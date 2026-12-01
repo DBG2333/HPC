@@ -44,7 +44,7 @@ for question in questions
 ```
 
 ### 4 启动服务(LLM engine)
-具体见[[Engine]]，启动要包括最大上下文，最大处理prompt数
+具体见[[Engine]]，启动要包括最大上下文，调度器同时运行的最大处理prompt数
 
 ``` python
 llm = LLM(
