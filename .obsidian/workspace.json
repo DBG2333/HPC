@@ -97,12 +97,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "nano-vllm/框架层/Engine.md",
+                "file": "nano-vllm/框架层/sequence.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Engine"
+              "title": "sequence"
             }
           }
         ],
@@ -283,10 +283,10 @@
   },
   "active": "9fac860420ed1363",
   "lastOpenFiles": [
-    "nano-vllm/框架层/Queue.md",
-    "nano-vllm/框架层/Routine.md",
-    "nano-vllm/框架层/Engine.md",
     "nano-vllm/框架层/Scheduler.md",
+    "nano-vllm/框架层/Engine.md",
+    "nano-vllm/框架层/sequence.md",
+    "nano-vllm/框架层/Routine.md",
     "nano-vllm/框架层/Run.md",
     "nano-vllm/框架层和模型层的耦合.md",
     "nano-vllm/模型层",
