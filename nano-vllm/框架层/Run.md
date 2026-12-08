@@ -22,8 +22,9 @@ cu_seqlens_k = [0, 3, 5]
 因为旧前缀的输出已经计算过了，旧 token 的 Q 没有必要再次计算；但新 token 仍然需要查询旧 token 的 K/V，
 所以当检测到：cu_seqlens_k[-1] > cu_seqlens_q[-1]，就说明存在 prefix cache，于是准备 block_tables。
 
-slot 映射: 把当前 token 的 K/V 映射到 KV Cache 的物理位置。
-prefix cache
+写入新 K/V：slot_mapping
+读取历史 K/V：block_tables
+
 
 # Function
 
