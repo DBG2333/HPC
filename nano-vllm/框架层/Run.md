@@ -18,7 +18,7 @@ key同理，但是K存在prefix cache，所以Q和K不一定等长
 例2:  length Q_1=3 lengthQ_2=2 ，其中length Q_1=2有cache
 cu_seqlens_q = [0, 1, 3]
 cu_seqlens_k = [0, 3, 5]
-因为Q
+因为旧前缀的输出已经计算过了，旧 token 的 Q 没有必要再次计算；但新 token 仍然需要查询旧 token 的 K/V，
 
 slot 映射: 把当前 token 的 K/V 映射到 KV Cache 的物理位置。
 prefix cache
