@@ -12,7 +12,7 @@ ModelRunner.__init__()
 ## prefill 过程
  准备好要计算的index（start=end index of cache length =seq length）
 变长序列边界:
-page 映射
+slot 映射: 把当前 token 的 K/V 映射到 KV Cache 的物理位置。
 prefix cache
 
 # Function
@@ -26,6 +26,7 @@ self.kv_cache = torch.empty(2, hf_config.num_hidden_layers, config.num_kvcache_b
 # prepare_decode
 
 # prepare_block_tables
+逻辑地址和物理地址的映射
 
 # prepare_sample
 
