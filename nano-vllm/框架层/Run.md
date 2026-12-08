@@ -25,6 +25,15 @@ cu_seqlens_k = [0, 3, 5]
 写入新 K/V：slot_mapping
 读取历史 K/V：block_tables
 
+block_tables 是逻辑 block 到物理 block 的映射表
+例如：
+
+seq.block_table = [5, 9]
+
+表示：
+
+逻辑 block 0 -> 物理 block 5
+逻辑 block 1 -> 物理 block 9
 
 # Function
 
