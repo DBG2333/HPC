@@ -11,7 +11,10 @@ ModelRunner.__init__()
 
 ## prefill 过程
  准备好要计算的index（start=end index of cache length =seq length）
-变长序列边界:
+变长序列边界: Query/Key
+length Q_1=3 length Q_2=2   cu_seqlens_q = [0, 3, 5]
+key同理，但是K存在prefix cache，所以Q和K不一定等长
+
 slot 映射: 把当前 token 的 K/V 映射到 KV Cache 的物理位置。
 prefix cache
 
