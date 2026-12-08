@@ -35,6 +35,8 @@ seq.block_table = [5, 9]
 逻辑 block 0 -> 物理 block 5
 逻辑 block 1 -> 物理 block 9
 
+
+
 # Function
 
 ## allocate_kv_cache
