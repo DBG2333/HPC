@@ -6,4 +6,6 @@ deque runing   （decode 队列）
 
 # Function
 # 构造函数
-通过输入的seq生成 block table
+ 
+ 1.  不存在 prefix，调用block_manager.can_allocate通过输入的seq生成 block table
+ 2. 存在 prefix，
